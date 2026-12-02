@@ -1,0 +1,195 @@
+[
+    {
+        "restaurant_name": "Food Paradise",
+        "menu": {
+            "starters": [
+                {
+                    "id": "f2a91c",
+                    "name": "Veg Manchurian",
+                    "sizes": {
+                        "Half": 60,
+                        "Full": 120
+                    }
+                },
+                {
+                    "id": "b83d65",
+                    "name": "Paneer Tikka",
+                    "sizes": {
+                        "Half": 90,
+                        "Full": 180
+                    }
+                },
+                {
+                    "id": "74e5aa",
+                    "name": "French Fries",
+                    "sizes": {
+                        "Half": 45,
+                        "Full": 90
+                    }
+                },
+                {
+                    "id": "19cc47",
+                    "name": "Spring Roll",
+                    "sizes": {
+                        "Half": 50,
+                        "Full": 100
+                    }
+                }
+            ],
+            "main_course": [
+                {
+                    "id": "d6b228",
+                    "name": "Paneer Butter Masala",
+                    "sizes": {
+                        "Half": 100,
+                        "Full": 200
+                    }
+                },
+                {
+                    "id": "8a3f11",
+                    "name": "Dal Makhani",
+                    "sizes": {
+                        "Half": 80,
+                        "Full": 160
+                    }
+                },
+                {
+                    "id": "c05e94",
+                    "name": "Shahi Paneer",
+                    "sizes": {
+                        "Half": 110,
+                        "Full": 220
+                    }
+                },
+                {
+                    "id": "3db670",
+                    "name": "Mix Veg",
+                    "sizes": {
+                        "Half": 75,
+                        "Full": 150
+                    }
+                }
+            ],
+            "rice_biryani": [
+                {
+                    "id": "9f184c",
+                    "name": "Veg Biryani",
+                    "sizes": {
+                        "Half": 80,
+                        "Full": 160
+                    }
+                },
+                {
+                    "id": "55ad82",
+                    "name": "Chicken Biryani",
+                    "sizes": {
+                        "Half": 110,
+                        "Full": 220
+                    }
+                },
+                {
+                    "id": "ec7b39",
+                    "name": "Jeera Rice",
+                    "sizes": {
+                        "Half": 50,
+                        "Full": 100
+                    }
+                }
+            ],
+            "fast_food": [
+                {
+                    "id": "21d4fb",
+                    "name": "Veg Burger",
+                    "sizes": {
+                        "Half": 40,
+                        "Full": 80
+                    }
+                },
+                {
+                    "id": "6cae53",
+                    "name": "Cheese Burger",
+                    "sizes": {
+                        "Half": 60,
+                        "Full": 120
+                    }
+                },
+                {
+                    "id": "a407db",
+                    "name": "Margherita Pizza",
+                    "sizes": {
+                        "Half": 90,
+                        "Full": 180
+                    }
+                },
+                {
+                    "id": "b9c126",
+                    "name": "Veg Sandwich",
+                    "sizes": {
+                        "Half": 50,
+                        "Full": 100
+                    }
+                },
+                {
+                    "id": "b9c126 ",
+                    "name": "Veg Sandwich",
+                    "sizes": {
+                        "Half": 50,
+                        "Full": 100
+                    }
+                },
+                {
+                    "id": "1001",
+                    "name": "pizza",
+                    "sizes": {
+                        "Half": 58,
+                        "Full": 110
+                    }
+                }
+            ],
+            "drinks": [
+                {
+                    "id": "402f8e",
+                    "name": "Cold Coffee",
+                    "sizes": {
+                        "Half": 50,
+                        "Full": 100
+                    }
+                },
+                {
+                    "id": "d178a5",
+                    "name": "Mango Shake",
+                    "sizes": {
+                        "Half": 45,
+                        "Full": 90
+                    }
+                },
+                {
+                    "id": "75e3c0",
+                    "name": "Sprite",
+                    "sizes": {
+                        "Half": 20,
+                        "Full": 40
+                    }
+                }
+            ],
+            "desserts": [
+                {
+                    "id": "aabf62",
+                    "name": "Gulab Jamun",
+                    "sizes": {
+                        "Half": 25,
+                        "Full": 50
+                    }
+                },
+                {
+                    "id": "34d915",
+                    "name": "Ice Cream",
+                    "sizes": {
+                        "Half": 30,
+                        "Full": 60
+                    }
+                }
+            ]
+        }
+    }
+]
